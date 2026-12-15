@@ -1,0 +1,26 @@
+a=[[1,2,3], [5,3,1], [7,9,8,]]
+b=[[1,2], [4,3], [5,6]]
+
+p=len(a)
+q=len(a[0])
+t=len(b)
+r=len(b[0])
+
+if(q != t):
+    print("Error! Matrix sizes are not competible")
+    quit()
+
+c=[]
+for row in range(p):
+    curr_row = []
+    for col in range(r):
+        curr_row.append(0)    
+    c.append(curr_row)
+
+for i in range(p):
+          for j in range(r):
+              curr_val = 0
+              for k in range(q):
+                  curr_val += a[i][j] * b[k][j]
+                  c[i][j] = curr_val
+print(c)
