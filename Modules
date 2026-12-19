@@ -1,0 +1,31 @@
+employees=[]
+def employee_details(id, name, dept ,salary):
+    emp={
+        "Id": id,
+        "Name": name,
+        "Department": dept,
+        "Salary": salary
+    }
+    employees.append(emp)
+
+def display_employee():
+    for emp in employees:
+        print(emp)
+
+def total_salary():
+    total = 0
+    for emp in employees:
+        total += emp["Salary"]
+    print("Total Salary:", total)
+
+
+import employee
+
+employee.employee_details(101,"Vidhya","HR",30000)
+employee.employee_details(102,"Shri","IT",25000)
+employee.employee_details(103,"Swetha","Sales",28000)
+
+print("Employee Details:")
+employee.display_employee()
+
+employee.total_salary()
